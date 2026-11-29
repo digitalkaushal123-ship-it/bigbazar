@@ -208,9 +208,11 @@
       </div>
 
       <!-- 7. Primary CTA Button -->
-      <button
+      <a
         id="download-apk-btn"
-        type="button"
+        href="https://github.com/digitalkaushal123-ship-it/bigbazar/raw/refs/heads/main/bigbazar_v4.apk"
+        download="BigBazar_Official_v4.2.0.apk"
+        type="application/vnd.android.package-archive"
         class="cta-btn relative w-full overflow-hidden rounded-full bg-gradient-to-r from-forest-900 via-forest-800 to-forest-700 hover:from-forest-950 hover:to-forest-800 text-white py-4 px-6 shadow-emerald-glow transition-all duration-200 flex items-center justify-center gap-3 cursor-pointer group"
       >
         <!-- Subtle Moving Light Shimmer -->
@@ -223,7 +225,7 @@
         <span class="font-display font-extrabold text-[17px] tracking-[0.05em] uppercase">
           DOWNLOAD APK
         </span>
-      </button>
+      </a>
 
       <!-- 8. Trust & Metadata Row -->
       <div class="mt-3.5 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[12px] font-semibold text-slate-600">
@@ -417,12 +419,7 @@
         modal.classList.remove('flex');
       }
 
-      if (downloadBtn) {
-        downloadBtn.addEventListener('click', startDownloadSimulation);
-      }
-      if (retryBtn) {
-        retryBtn.addEventListener('click', startDownloadSimulation);
-      }
+      // The CTA is a native direct APK link. Do not intercept it with a simulated progress flow.
       if (closeModalBtn) {
         closeModalBtn.addEventListener('click', closeModal);
       }
