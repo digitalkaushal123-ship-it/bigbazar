@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIG BAZAR — Official App Download</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Montserrat for bold geometric impact -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;0,900;1,800;1,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Montserrat"', 'sans-serif'],
+          },
+          colors: {
+            forest: {
+              950: '#022C22',
+              900: '#064E3B',
+              800: '#065F46',
+              700: '#047857',
+              600: '#059669',
+              500: '#10B981',
+              100: '#D1FAE5',
+              50: '#ECFDF5',
+            }
+          },
+          boxShadow: {
+            'emerald-glow': '0 10px 30px -5px rgba(4, 120, 87, 0.35), 0 4px 12px -2px rgba(6, 78, 59, 0.25)',
+            'badge-glow': '0 0 38px rgba(16, 185, 129, 0.28), 0 12px 28px -8px rgba(2, 44, 34, 0.35)',
+            'card-soft': '0 20px 50px -12px rgba(6, 78, 59, 0.12)',
+          },
+          animation: {
+            'pulse-slow': 'pulse 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'shimmer': 'shimmer 2.8s infinite linear',
+          },
+          keyframes: {
+            shimmer: {
+              '0%': { transform: 'translateX(-120%) skewX(-20deg)' },
+              '100%': { transform: 'translateX(220%) skewX(-20deg)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Tabular numerals so the countdown timer never jitters */
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Subtle radial ambient mint glow at the top */
+    .ambient-top-glow {
+      background: radial-gradient(
+        circle at 50% 0%,
+        rgba(16, 185, 129, 0.14) 0%,
+        rgba(236, 253, 245, 0.65) 38%,
+        rgba(255, 255, 255, 1) 75%
+      );
+    }
+
+    /* Smooth button press feedback */
+    .cta-btn:active {
+      transform: scale(0.985);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-white sm:bg-slate-50 text-forest-950 font-sans antialiased selection:bg-forest-100 selection:text-forest-900 flex items-center justify-center sm:p-4">
+
+  <!-- Main Mobile-First Container (Full-bleed on mobile, crisp 440px framed card on desktop) -->
+  <main class="relative w-full max-w-[440px] min-h-screen sm:min-h-[780px] bg-white ambient-top-glow sm:rounded-[34px] sm:border sm:border-forest-900/15 sm:shadow-card-soft flex flex-col justify-between px-6 pt-9 pb-7 overflow-hidden">
+
+    <!-- Top Subtle Emerald Highlight Bar (Matches subtle top rim glow in screenshot) -->
+    <div class="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-44 h-[3px] rounded-full bg-gradient-to-r from-transparent via-forest-600 to-transparent opacity-70"></div>
+
+    <!-- Center Content Stack -->
+    <div class="flex flex-col items-center text-center my-auto">
+
+      <!-- 1. Circular Emblem Logo Badge -->
+      <div class="relative mb-6 group select-none">
+        <!-- Outer Ambient Glow Ring -->
+        <div class="w-[186px] h-[186px] rounded-full p-[3px] bg-gradient-to-b from-forest-500 via-forest-700 to-forest-950 shadow-badge-glow transition-transform duration-300 group-hover:scale-[1.02]">
+          <!-- Inner Dark Green Gradient Circle -->
+          <div class="relative w-full h-full rounded-full bg-gradient-to-b from-[#064E3B] via-[#04392B] to-[#022C22] flex flex-col items-center justify-between py-4 px-3 overflow-hidden">
+
+            <!-- Subtle Radial Inner Spotlight -->
+            <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_28%,rgba(16,185,129,0.28),transparent_68%)]"></div>
+
+            <!-- Dashed Concentric Inner Ring -->
+            <div class="pointer-events-none absolute inset-[7px] rounded-full border border-dashed border-emerald-300/40"></div>
+
+            <!-- Custom SVG Crown / Market-Star Emblem -->
+            <div class="relative z-10 mt-1 flex items-center justify-center">
+              <svg width="64" height="58" viewBox="0 0 80 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Big Bazar Crown Emblem">
+                <defs>
+                  <linearGradient id="crownMain" x1="40" y1="6" x2="40" y2="56" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFFFFF" />
+                    <stop offset="65%" stop-color="#D1FAE5" />
+                    <stop offset="100%" stop-color="#6EE7B7" />
+                  </linearGradient>
+                  <linearGradient id="goldAccent" x1="40" y1="4" x2="40" y2="66" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FDE68A" />
+                    <stop offset="50%" stop-color="#F59E0B" />
+                    <stop offset="100%" stop-color="#34D399" />
+                  </linearGradient>
+                  <filter id="emblemGlow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#10B981" flood-opacity="0.55" />
+                  </filter>
+                </defs>
+
+                <!-- Radiating Accent Lines -->
+                <line x1="10" y1="44" x2="22" y2="42" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" />
+                <line x1="70" y1="44" x2="58" y2="42" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" />
+
+                <!-- Crown & Market Star Silhouette -->
+                <g filter="url(#emblemGlow)">
+                  <!-- Center Spear / Star Spire -->
+                  <path d="M40 6L46.5 23L40 20L33.5 23L40 6Z" fill="url(#crownMain)" />
+                  <!-- Left & Right Sweeping Crown Wings -->
+                  <path d="M16 18C16 29 23 38 35 40V27L25 31L16 18Z" fill="url(#crownMain)" />
+                  <path d="M64 18C64 29 57 38 45 40V27L55 31L64 18Z" fill="url(#crownMain)" />
+                  <!-- Center Shield Pillar -->
+                  <rect x="37.5" y="21" width="5" height="22" rx="2.5" fill="url(#crownMain)" />
+                  <!-- Three Horizontal Prosperity Bars -->
+                  <rect x="31" y="26.5" width="18" height="2.4" rx="1.2" fill="#022C22" />
+                  <rect x="32.5" y="30.5" width="15" height="2.4" rx="1.2" fill="#022C22" />
+                  <!-- Crown Base Collar & Pedestal -->
+                  <rect x="27" y="42.5" width="26" height="4" rx="2" fill="url(#goldAccent)" />
+                  <path d="M33 49H47L44 54H36L33 49Z" fill="url(#crownMain)" />
+                  <!-- Center Gem -->
+                  <circle cx="40" cy="44.5" r="2.2" fill="#022C22" />
+                  <!-- Vertical Stem Down to Banner -->
+                  <rect x="39" y="54" width="2" height="12" fill="url(#goldAccent)" opacity="0.85" />
+                </g>
+              </svg>
+            </div>
+
+            <!-- Bold Italic Brand Ribbon Strip -->
+            <div class="relative z-10 w-full py-1.5 px-2 bg-gradient-to-r from-transparent via-forest-700/80 to-transparent border-y border-emerald-400/25">
+              <span class="block font-display font-black italic text-[20px] leading-none tracking-tight text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)]">
+                BIG BAZAR
+              </span>
+            </div>
+
+            <!-- Subtitle Inside Emblem -->
+            <span class="relative z-10 mb-0.5 text-[9.5px] font-bold tracking-[0.24em] text-emerald-200/95 uppercase">
+              ORIGINAL APP
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Live Status Pill -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest-50 border border-forest-800/30 shadow-xs mb-4">
+        <span class="relative flex h-2.5 w-2.5">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-forest-500 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-forest-600"></span>
+        </span>
+        <span class="text-[11px] font-extrabold tracking-[0.14em] text-forest-900 uppercase">
+          LIVE NOW
+        </span>
+      </div>
+
+      <!-- 3. Main Hero Title -->
+      <h1 class="font-display font-black text-[38px] sm:text-[42px] leading-[1.05] tracking-[-0.02em] text-forest-950 uppercase mb-2.5">
+        BIG BAZAR
+      </h1>
+
+      <!-- 4. Active Members Subtitle -->
+      <p class="text-[15.5px] font-medium text-slate-600 mb-5">
+        <strong id="member-count" class="font-extrabold text-forest-900 tabular-nums">70,307+</strong>
+        <span class="text-forest-950/75 font-semibold">active members</span>
+      </p>
+
+      <!-- 5. Inline Feature Row -->
+      <div class="flex items-center justify-center gap-6 text-[13.5px] font-bold text-forest-950 mb-6">
+        <div class="inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-check text-forest-600 text-sm"></i>
+          <span>100% Free</span>
+        </div>
+        <div class="inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-bolt text-forest-700 text-sm"></i>
+          <span>Instant Access</span>
+        </div>
+      </div>
+
+      <!-- 6. Countdown Timer Box -->
+      <div class="w-full rounded-2xl bg-forest-50/90 border border-forest-800/20 px-5 py-3.5 mb-6 flex items-center justify-center gap-2.5 shadow-2xs">
+        <span class="text-[12.5px] font-extrabold tracking-[0.08em] text-forest-950/75 uppercase">
+          OFFER ENDS IN:
+        </span>
+        <span id="countdown-display" class="font-display font-extrabold text-[22px] leading-none text-forest-700 tabular-nums tracking-tight">
+          14:47
+        </span>
+      </div>
+
+      <!-- 7. Primary CTA Button -->
+      <button
+        id="download-apk-btn"
+        type="button"
+        class="cta-btn relative w-full overflow-hidden rounded-full bg-gradient-to-r from-forest-900 via-forest-800 to-forest-700 hover:from-forest-950 hover:to-forest-800 text-white py-4 px-6 shadow-emerald-glow transition-all duration-200 flex items-center justify-center gap-3 cursor-pointer group"
+      >
+        <!-- Subtle Moving Light Shimmer -->
+        <span class="pointer-events-none absolute inset-0 w-1/2 h-full bg-gradient-to-r from-transparent via-white/20 to-transparent animate-shimmer"></span>
+
+        <!-- White Android Icon -->
+        <i class="fa-brands fa-android text-[22px] text-white transition-transform duration-200 group-hover:scale-110"></i>
+
+        <!-- Bold Uppercase Label -->
+        <span class="font-display font-extrabold text-[17px] tracking-[0.05em] uppercase">
+          DOWNLOAD APK
+        </span>
+      </button>
+
+      <!-- 8. Trust & Metadata Row -->
+      <div class="mt-3.5 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[12px] font-semibold text-slate-600">
+        <span class="inline-flex items-center gap-1.5 text-forest-900 font-bold">
+          <i class="fa-solid fa-shield-halved text-forest-600 text-[13px]"></i>
+          Verified Safe
+        </span>
+        <span class="text-forest-800/35">•</span>
+        <span>Version 4.2.0</span>
+        <span class="text-forest-800/35">•</span>
+        <span>18.6 MB</span>
+      </div>
+    </div>
+
+    <!-- 9. Footer Tagline -->
+    <footer class="pt-6 text-center">
+      <p class="text-[11.5px] font-extrabold tracking-[0.22em] text-forest-900/80 uppercase">
+        PLAY HIGH. WIN BIG.
+      </p>
+    </footer>
+
+  </main>
+
+  <!-- Interactive Download Progress Modal (No alert() used) -->
+  <div
+    id="download-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-forest-950/60 backdrop-blur-xs p-4 transition-opacity duration-200"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="w-full max-w-[380px] rounded-3xl bg-white border border-forest-800/20 p-6 shadow-2xl text-center transform transition-all">
+      <!-- Icon Badge -->
+      <div id="modal-icon-wrap" class="mx-auto mb-4 w-14 h-14 rounded-2xl bg-forest-50 border border-forest-700/20 flex items-center justify-center text-forest-700 text-2xl">
+        <i id="modal-icon" class="fa-brands fa-android animate-bounce"></i>
+      </div>
+
+      <!-- Heading -->
+      <h2 id="modal-title" class="font-display font-extrabold text-xl text-forest-950 mb-1">
+        Preparing BIG BAZAR APK
+      </h2>
+      <p id="modal-subtitle" class="text-xs font-medium text-slate-500 mb-5">
+        BigBazar_Official_v4.2.0.apk • 18.6 MB
+      </p>
+
+      <!-- Progress Bar -->
+      <div class="w-full h-3 rounded-full bg-forest-50 border border-forest-800/15 overflow-hidden mb-2.5">
+        <div
+          id="download-progress-bar"
+          class="h-full w-0 rounded-full bg-gradient-to-r from-forest-800 to-forest-500 transition-all duration-150"
+        ></div>
+      </div>
+
+      <!-- Percentage & Speed Indicator -->
+      <div class="flex items-center justify-between text-[11.5px] font-bold text-forest-900 mb-5 tabular-nums">
+        <span id="download-status-text">Connecting to secure mirror...</span>
+        <span id="download-percent">0%</span>
+      </div>
+
+      <!-- Install Tip Box -->
+      <div class="rounded-xl bg-forest-50/80 border border-forest-700/15 p-3 text-left text-[11.5px] text-forest-950/80 mb-5 flex items-start gap-2.5">
+        <i class="fa-solid fa-circle-info text-forest-700 mt-0.5"></i>
+        <span>
+          If prompted by Android, tap <strong>"Download anyway"</strong> and enable <strong>"Install from Unknown Sources"</strong> to complete setup.
+        </span>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex gap-2.5">
+        <button
+          id="close-modal-btn"
+          type="button"
+          class="w-full py-3 px-4 rounded-full border border-forest-800/25 text-forest-900 font-bold text-xs uppercase tracking-wider hover:bg-forest-50 transition-colors cursor-pointer"
+        >
+          Close
+        </button>
+        <button
+          id="retry-download-btn"
+          type="button"
+          class="hidden w-full py-3 px-4 rounded-full bg-forest-800 text-white font-bold text-xs uppercase tracking-wider hover:bg-forest-900 transition-colors cursor-pointer"
+        >
+          Download Again
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * BIG BAZAR Landing Page Controller
+     * Handles live countdown timer starting at 14:47, subtle active member counter updates,
+     * and interactive APK download progress experience.
+     */
+    (function () {
+      // 1. Live Countdown Timer (Starts at 14 minutes 47 seconds = 887 seconds)
+      let remainingSeconds = 14 * 60 + 47;
+      const countdownEl = document.getElementById('countdown-display');
+
+      function formatTime(totalSecs) {
+        const mins = Math.floor(totalSecs / 60);
+        const secs = totalSecs % 60;
+        return String(mins).padStart(2, '0') + ':' + String(secs).padStart(2, '0');
+      }
+
+      if (countdownEl) {
+        countdownEl.textContent = formatTime(remainingSeconds);
+        setInterval(() => {
+          if (remainingSeconds > 0) {
+            remainingSeconds -= 1;
+          } else {
+            // Reset smoothly so offer remains active for late visitors
+            remainingSeconds = 14 * 60 + 47;
+          }
+          countdownEl.textContent = formatTime(remainingSeconds);
+        }, 1000);
+      }
+
+      // 2. Interactive APK Download Modal & Progress Simulation
+      const downloadBtn = document.getElementById('download-apk-btn');
+      const modal = document.getElementById('download-modal');
+      const closeModalBtn = document.getElementById('close-modal-btn');
+      const retryBtn = document.getElementById('retry-download-btn');
+      const progressBar = document.getElementById('download-progress-bar');
+      const percentText = document.getElementById('download-percent');
+      const statusText = document.getElementById('download-status-text');
+      const modalTitle = document.getElementById('modal-title');
+      const modalIcon = document.getElementById('modal-icon');
+
+      let downloadInterval = null;
+
+      function triggerSyntheticApkDownload() {
+        try {
+          // Creates a clean lightweight placeholder file download so browser download bar responds realistically
+          const content = 'BIG BAZAR Official App Package (v4.2.0) - Verified Safe';
+          const blob = new Blob([content], { type: 'application/vnd.android.package-archive' });
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement('a');
+          link.href = url;
+          link.download = 'BigBazar_Official_v4.2.0.apk';
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          setTimeout(() => URL.revokeObjectURL(url), 2000);
+        } catch (err) {
+          // Fail gracefully in restricted sandboxed previews
+          console.info('Download simulation completed.');
+        }
+      }
+
+      function startDownloadSimulation() {
+        if (downloadInterval) clearInterval(downloadInterval);
+
+        // Reset modal state
+        let progress = 0;
+        progressBar.style.width = '0%';
+        percentText.textContent = '0%';
+        statusText.textContent = 'Verifying package signature...';
+        modalTitle.textContent = 'Downloading BIG BAZAR';
+        modalIcon.className = 'fa-brands fa-android animate-bounce text-forest-700';
+        retryBtn.classList.add('hidden');
+
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+
+        downloadInterval = setInterval(() => {
+          const increment = Math.floor(Math.random() * 14) + 8;
+          progress = Math.min(100, progress + increment);
+          progressBar.style.width = progress + '%';
+          percentText.textContent = progress + '%';
+
+          if (progress < 35) {
+            statusText.textContent = 'Verifying package signature...';
+          } else if (progress < 80) {
+            statusText.textContent = 'Downloading BigBazar_v4.2.0.apk...';
+          } else if (progress < 100) {
+            statusText.textContent = 'Finalizing 18.6 MB package...';
+          } else {
+            clearInterval(downloadInterval);
+            statusText.textContent = 'Download complete!';
+            modalTitle.textContent = 'APK Ready to Install';
+            modalIcon.className = 'fa-solid fa-circle-check text-forest-600';
+            retryBtn.classList.remove('hidden');
+            triggerSyntheticApkDownload();
+          }
+        }, 220);
+      }
+
+      function closeModal() {
+        if (downloadInterval) clearInterval(downloadInterval);
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      if (downloadBtn) {
+        downloadBtn.addEventListener('click', startDownloadSimulation);
+      }
+      if (retryBtn) {
+        retryBtn.addEventListener('click', startDownloadSimulation);
+      }
+      if (closeModalBtn) {
+        closeModalBtn.addEventListener('click', closeModal);
+      }
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeModal();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
